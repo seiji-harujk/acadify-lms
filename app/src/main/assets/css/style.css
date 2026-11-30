@@ -11,3 +11,22 @@
 
 /* Guided slide study */
 .slide-study{scroll-margin-top:88px}.slide-progress{margin:0 0 14px}.slide-study .image-scroll{margin:0 0 14px}.slide-study .lesson-body p:not(.eyebrow){font-size:15px;line-height:1.7}.slide-study .eyebrow{font-size:10px;letter-spacing:1px}.study-controls{margin-top:18px}.study-controls button{flex:1}.media-card{display:grid;gap:10px}.media-card h2{margin:0}.media-card video{width:100%;max-height:60vh;border-radius:10px;background:#101010}.media-card .primary,.media-card .secondary{justify-self:start}.media-card p{font-size:13px}.slide-study select{margin-top:6px}.slide-study button:disabled{opacity:.45;cursor:default}
+
+/* Acadify official branding */
+.brand-logo{width:42px;height:42px;display:block;object-fit:contain;flex:none;filter:drop-shadow(0 2px 4px #182a661c)}
+.about-brand{display:flex;flex-direction:column;align-items:center;text-align:center;padding:26px 16px 22px;background:var(--surface);border:1px solid var(--line);border-radius:23px;box-shadow:var(--shadow);margin-bottom:18px}
+.about-logo{display:block;object-fit:contain;margin-bottom:14px;filter:drop-shadow(0 8px 12px #182a6626)}
+.about-brand .eyebrow{margin:0 0 8px}
+.about-brand h1{font-size:32px}
+
+
+/* Editorial credits: a centered, borderless team section */
+.creator-section{margin:29px 0 23px;padding:24px 12px 26px;text-align:center;position:relative;border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+.creator-section h2{font-size:24px;line-height:1.2;letter-spacing:-.6px}
+.creator-intro{font-size:13px;margin:8px auto 0;max-width:260px;line-height:1.55}
+.creator-roster{list-style:none;padding:0;margin:24px auto 0;display:flex;flex-wrap:wrap;justify-content:center;gap:22px 12px;max-width:460px}
+.creator-roster li{display:flex;flex-direction:column;align-items:center;gap:9px;flex:0 1 calc(50% - 6px);min-width:0;max-width:165px}
+.creator-avatar{width:49px;height:49px;display:grid;place-items:center;background:var(--accent-soft);color:var(--accent);border-radius:50%;font-size:15px;font-weight:800;letter-spacing:.3px}
+.creator-roster li:nth-child(even) .creator-avatar{background:var(--green-soft);color:var(--green)}
+.creator-name{font-size:13px;line-height:1.4;font-weight:700;color:var(--ink);overflow-wrap:anywhere;max-width:145px}
+@media(min-width:650px){.creator-roster{max-width:100%;gap:18px}.creator-roster li{flex:1 1 95px;max-width:130px}}

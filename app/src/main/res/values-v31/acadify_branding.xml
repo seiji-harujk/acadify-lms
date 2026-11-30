@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <style name="Theme.Acadify.Launch" parent="Theme.Acadify">
+        <item name="android:windowBackground">@color/acadify_launch_background</item>
+        <item name="android:windowSplashScreenBackground">@color/acadify_launch_background</item>
+        <item name="android:windowSplashScreenAnimatedIcon">@drawable/acadify_splash_mark</item>
+        <item name="android:statusBarColor">@color/acadify_launch_background</item>
+        <item name="android:navigationBarColor">@color/acadify_launch_background</item>
+        <item name="android:windowLightStatusBar">false</item>
+        <item name="android:windowLightNavigationBar">false</item>
+    </style>
+</resources>

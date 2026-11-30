@@ -35,6 +35,7 @@ public class MainActivity extends AppCompatActivity {
     private VideoView videoView;
 
     @Override protected void onCreate(Bundle savedInstanceState) {
+        setTheme(R.style.Theme_Acadify);
         super.onCreate(savedInstanceState);
         FrameLayout root = new FrameLayout(this);
         webView = new WebView(this);
